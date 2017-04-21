@@ -67,6 +67,7 @@ After=network.target
 User=denis
 Group=www-data
 WorkingDirectory=/home/denis/benchmark-scoreboard
+Environment="BSFLASK_ENV=production"
 Environment="PATH=/home/denis/benchmark-scoreboard/bsflask/bin"
 Environment="PYTHONPATH=$PYTHONPATH:/home/denis/benchmark-scoreboard/"
 ExecStart=/home/denis/benchmark-scoreboard/bsflask/bin/gunicorn -c python:src.gconfig src.application:app
