@@ -68,7 +68,8 @@ User=denis
 Group=www-data
 WorkingDirectory=/home/denis/benchmark-scoreboard
 Environment="PATH=/home/denis/benchmark-scoreboard/bsflask/bin"
-ExecStart=/home/denis/benchmark-scoreboard/bsflask/bin/gunicorn --workers 3 --bind unix:benchmark_scoreboard.sock -m 007 src.application:app
+Environment="PYTHONPATH=$PYTHONPATH:/home/denis/benchmark-scoreboard/"
+ExecStart=/home/denis/benchmark-scoreboard/bsflask/bin/gunicorn -c python:src.gconfig src.application:app
 
 [Install]
 WantedBy=multi-user.target
