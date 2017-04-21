@@ -68,6 +68,10 @@ User=denis
 Group=www-data
 WorkingDirectory=/home/denis/benchmark-scoreboard
 Environment="BSFLASK_ENV=production"
+Environment="BSFLASK_MYSQL_USERNAME=change"
+Environment="BSFLASK_MYSQL_PASSWORD=change"
+Environment="BSFLASK_MYSQL_HOSTNAME=localhost"
+Environment="BSFLASK_MYSQL_DATABASE=score"
 Environment="PATH=/home/denis/benchmark-scoreboard/bsflask/bin"
 Environment="PYTHONPATH=$PYTHONPATH:/home/denis/benchmark-scoreboard/"
 ExecStart=/home/denis/benchmark-scoreboard/bsflask/bin/gunicorn -c python:src.gconfig src.application:app
