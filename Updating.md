@@ -1,3 +1,9 @@
+## Easy Solution
+
+`git pull`
+
+## Complicated Solution
+
 If you deployed the app and want to update to a newer version all you have to do is:
 
 1. Stop the service.
