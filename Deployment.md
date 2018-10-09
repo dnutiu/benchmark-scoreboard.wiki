@@ -17,6 +17,7 @@ CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
 GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
 FLUSH PRIVILEGES;
 ```
+Warning: It's not secure to grant all privileges to a single user on all databases!
 4. Exit the mysql shell by typing `exit`.
 
 # Virtual Environment
